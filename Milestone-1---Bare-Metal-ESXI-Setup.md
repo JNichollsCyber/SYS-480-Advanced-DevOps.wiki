@@ -36,23 +36,51 @@
 <img width="629" height="442" alt="{1F47B4F8-4539-4E6D-8503-BA8F5DD850E0}" src="https://github.com/user-attachments/assets/be866090-4779-445b-8dd6-f9c155f9ddbd" />
 
 ## xubuntu Base
+
+### Creating Base VM
 <img width="930" height="592" alt="{67A51CBA-B3A3-4668-B5B9-2AAE43D022F3}" src="https://github.com/user-attachments/assets/01eabcbd-e9c0-4f4c-9abf-05197215e9da" />
 <img width="933" height="591" alt="{89CE74A8-1C67-490A-90D4-876EBC1E13A4}" src="https://github.com/user-attachments/assets/431b2296-3213-43cf-91f5-29d84a2004d4" />
+
+### Run Installer
 <img width="970" height="618" alt="{40A6ED43-E62F-45C4-94D5-3047B1F285A3}" src="https://github.com/user-attachments/assets/b322a19b-9864-4d0c-9d10-02ea13f2e83d" />
+
+### Select Minimal Install
 <img width="936" height="662" alt="{D87C96DB-95A7-4006-BC0E-E0C4329DF916}" src="https://github.com/user-attachments/assets/c4af5bee-fe36-437a-ac92-29fa34dd27fc" />
+
+### Erase Disk & Install
 <img width="933" height="665" alt="{8E42B7BE-B60C-441B-AAF1-0C2A8F76A2B5}" src="https://github.com/user-attachments/assets/524eb551-caf7-4122-9340-13a048b8aa46" />
+
+### Account Creation
 <img width="930" height="663" alt="{EB3B93DB-3423-49E5-8E92-881291DA45D2}" src="https://github.com/user-attachments/assets/7ccba0ee-43b1-4e21-9773-c1d0443088c0" />
+
+### Review Choices
 <img width="923" height="657" alt="{E30F1FA3-0CFA-416E-B656-29ADD3B2F8FF}" src="https://github.com/user-attachments/assets/71290d53-0976-407d-951f-2e75378839f6" />
+
+### Create Script (Not My Script)
 <img width="648" height="667" alt="{870E44DF-6F43-425C-9570-EA26CFC68881}" src="https://github.com/user-attachments/assets/b4bcd93d-1ed6-40d8-9074-433dd9b1f379" />
+
+### Run Script
 <img width="635" height="630" alt="{065B2B96-4012-4CC9-8427-D58F221F2000}" src="https://github.com/user-attachments/assets/a3c940e9-ab1d-4196-854b-0925ab188918" />
-<img width="851" height="538" alt="{3DE67267-56E8-497F-865B-EB579DE1C8D5}" src="https://github.com/user-attachments/assets/7492ac54-595e-46ff-a003-39aa09fdfa56" />
+
+### Remove Install Media
 <img width="676" height="96" alt="{C92C90AB-9386-459C-8033-652A94263CEE}" src="https://github.com/user-attachments/assets/110a6725-732c-47e4-bc73-f3d5e4508fb1" />
+
+### Create Snapshot
 <img width="480" height="350" alt="{9EEB284D-9DEA-4F1E-850C-286217378B40}" src="https://github.com/user-attachments/assets/40c91e88-4077-4639-b238-cd5b79711909" />
 
 ## xubuntu Config
 
+### Switch xubuntu to WAN
 <img width="760" height="96" alt="{360A9112-242F-4374-AD6B-3C8C828B8EF3}" src="https://github.com/user-attachments/assets/721301c8-02c5-41c7-96f7-ad76363ebc06" />
+
+### Create Named User
 <img width="593" height="189" alt="{CB250A04-E0B3-46A9-8C8C-9C1D1FB12307}" src="https://github.com/user-attachments/assets/a21d7a68-51c2-4297-8d46-1d1ad5f80f7d" />
+
+### Modify Named User
 <img width="574" height="191" alt="{0156742B-8211-4792-8BC3-3D68BF4790FD}" src="https://github.com/user-attachments/assets/a9a54378-8c62-47b8-b1f7-f91d595e04df" />
+
+### Delete Default User
 <img width="405" height="208" alt="{69718560-04FE-4CB9-8868-9D53D8B4A645}" src="https://github.com/user-attachments/assets/ae0dac72-7d32-42e7-ae35-2d0ec20d4d24" />
+
+### Network Config
 <img width="629" height="433" alt="{C52FA212-BA5E-40F1-BCEA-1BF7DEA91A3B}" src="https://github.com/user-attachments/assets/319e963f-5bb3-44d0-82df-fa5c4414ce88" />
