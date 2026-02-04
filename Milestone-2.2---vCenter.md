@@ -40,3 +40,27 @@
 ### Install:
 
 <img width="953" height="248" alt="{0514F875-4A1E-41C8-8FCF-AA40A00871E4}" src="https://github.com/user-attachments/assets/0b1c0a3b-28ae-40f3-918c-a11a5aadad66" />
+
+### Success
+
+<img width="954" height="386" alt="{12CF7E65-C6CE-4A83-8A73-CDDE31D1D355}" src="https://github.com/user-attachments/assets/7242336c-340e-4e2f-93f1-ff7c86ea55f3" />
+
+### Server Config (Part 2)
+
+<img width="694" height="288" alt="{DB00E3E1-118D-4B7E-86F8-EC208013318B}" src="https://github.com/user-attachments/assets/e6ac017d-968e-45b3-9337-1b73614d7887" />
+
+### SSO Config
+
+<img width="706" height="240" alt="{3D52A247-5119-4C62-AE77-11CC308350E3}" src="https://github.com/user-attachments/assets/8bb508fd-ef09-4c3b-a567-3a63055fc40f" />
+
+### Opt-Out
+
+<img width="751" height="569" alt="{62D69577-9966-4F2E-AA88-9DD6DE4E74A9}" src="https://github.com/user-attachments/assets/0363e82f-2366-40e5-b988-6180f7f6bd13" />
+
+### Final Config
+
+<img width="712" height="622" alt="{9856D11A-E08A-4431-B05A-2751319F2211}" src="https://github.com/user-attachments/assets/d720d396-8162-42af-bc1d-3132ec2b9481" />
+
+### Install
+
+<img width="760" height="270" alt="{9CD850F9-6768-46B4-A19C-56BDDEBA7B04}" src="https://github.com/user-attachments/assets/d529e678-7d0c-41ba-b63b-f3c70be11f81" />
