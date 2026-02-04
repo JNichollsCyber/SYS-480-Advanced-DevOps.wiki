@@ -68,3 +68,17 @@
 ### Success
 
 <img width="881" height="545" alt="{71B79755-1E82-46A1-A60A-9983F1BA8317}" src="https://github.com/user-attachments/assets/e6fccdb9-6f34-4ca2-b897-1ec7d05b2034" />
+
+## Config vCenter
+
+### Create Datacenter
+
+<img width="366" height="104" alt="{ED986100-A0B4-4418-9035-E4D2B2468E1F}" src="https://github.com/user-attachments/assets/121b2b07-f675-43ec-a44d-4e74e86d948d" />
+
+### Add Host
+
+<img width="277" height="73" alt="{F4A159B8-E9A3-46FC-A261-BBF0581E2388}" src="https://github.com/user-attachments/assets/855b0abc-abce-4ac5-9b4b-f838163afa78" />
+
+### I used IP Address
+
+<img width="645" height="235" alt="{6AC08D62-D509-4132-8976-F4DDC9F03811}" src="https://github.com/user-attachments/assets/31a97be6-e823-45ec-8ce1-178c8e7a0e81" />
