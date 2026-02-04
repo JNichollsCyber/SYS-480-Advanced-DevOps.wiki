@@ -35,10 +35,68 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 <img width="471" height="349" alt="{7B4062BE-B342-46D4-BBCC-45D7E2B4EFC8}" src="https://github.com/user-attachments/assets/d390ea0b-bb67-425e-8330-64ffa7b7b11f" />
 <img width="467" height="538" alt="{0CDFBF66-7EA6-4664-933B-B0DF85BF4361}" src="https://github.com/user-attachments/assets/22916da5-eb34-415d-865c-aae644c58e11" />
 
+<img width="512" height="319" alt="{EEB1FC58-A12D-4ACB-81CE-90C0BA0130CE}" src="https://github.com/user-attachments/assets/5d58534f-051b-45f6-ad20-223eccb08f03" />
 
 ## Powershell Commands
 
 ### Hostname
 ```
 Rename-Computer -NewName "DC01-JNicholls" -Restart
+```
+```
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+```
+Install-ADDSForest -DomainName james.local
+```
+```
+Add-DnsServerResourceRecordA -Name "vcenter01" -ZoneName "james.local" -IPv4Address "10.0.17.3"
+```
+```
+Add-DnsServerResourceRecordA -Name "FW01-JNicholls" -ZoneName "james.local" -IPv4Address "10.0.17.2"
+```
+```
+Add-DnsServerResourceRecordA -Name "MGMT01-JNicholls" -ZoneName "james.local" -IPv4Address "10.0.17.100"
+```
+```
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "DC01-JNicholls.james.local"
+```
+```
+Set-Service -Name TermService -StartupType Automatic -Status Running
+```
+```
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
+```
+Get-Service -Name TermService
+```
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+```
+```
+Add-DhcpServerInDC -DnsName DC01-JNicholls
+```
+```
+Restart-Service DHCPServer
+```
+```
+Add-DhcpServerv4Scope -Name "LAN-10.0.17.0" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+```
+```
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2
+```
+```
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
+```
+```
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsDomain "james.local"
+```
+```
+$pw = Read-Host "Enter Secret" -AsSecureString
+```
+```
+New-ADUser -Name "James Nicholls Admin" -SamAccountName "jnicholls-adm" -UserPrincipalName "jnicholls-adm@james.local" -AccountPassword $pw -Enabled $true
+```
+```
+Add-ADGroupMember "Domain Admins" "yourname-adm"
 ```
