@@ -1,3 +1,5 @@
 ### [[Milestone 1 - Bare Metal ESXI Setup]]
 
 ### [[Milestone 2.1 - Active Directory]]
+
+### [[Milestone 2.2 - vCenter]]
