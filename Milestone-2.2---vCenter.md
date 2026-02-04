@@ -64,3 +64,7 @@
 ### Install
 
 <img width="760" height="270" alt="{9CD850F9-6768-46B4-A19C-56BDDEBA7B04}" src="https://github.com/user-attachments/assets/d529e678-7d0c-41ba-b63b-f3c70be11f81" />
+
+### Success
+
+<img width="881" height="545" alt="{71B79755-1E82-46A1-A60A-9983F1BA8317}" src="https://github.com/user-attachments/assets/e6fccdb9-6f34-4ca2-b897-1ec7d05b2034" />
