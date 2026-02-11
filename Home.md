@@ -3,3 +3,5 @@
 ### [[Milestone 2.1 - Active Directory]]
 
 ### [[Milestone 2.2 - vCenter]]
+
+### [[Milestone 3 - vCenter SSO]]
