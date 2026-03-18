@@ -5,3 +5,5 @@
 ### [[Milestone 2.2 - vCenter]]
 
 ### [[Milestone 3 - vCenter SSO]]
+
+### [[Milestone 4 - PowerCLI & Linked Clones]]
