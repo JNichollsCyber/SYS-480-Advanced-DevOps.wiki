@@ -9,3 +9,5 @@
 ### [[Milestone 4 - PowerCLI & Linked Clones]]
 
 ### [[Milestone 5 - 480 Utils]]
+
+### [[Milestone 6.1 - Blue Network & Intro to Ansible]]
