@@ -11,3 +11,5 @@
 ### [[Milestone 5 - 480 Utils]]
 
 ### [[Milestone 6.1 - Blue Network & Intro to Ansible]]
+
+### [[Milestone 6.2 - Ansible Configuration for Vyos]]
