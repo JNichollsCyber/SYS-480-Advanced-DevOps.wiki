@@ -15,3 +15,5 @@
 ### [[Milestone 6.2 - Ansible Configuration for Vyos]]
 
 ### [[Milestone 7 - Deploying and Post-Provisioning of BlueX Linux Servers]]
+
+### [[Milestone 9 - Blue.Local]]
