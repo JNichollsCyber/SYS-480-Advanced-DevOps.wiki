@@ -13,3 +13,5 @@
 ### [[Milestone 6.1 - Blue Network & Intro to Ansible]]
 
 ### [[Milestone 6.2 - Ansible Configuration for Vyos]]
+
+### [[Milestone 7 - Deploying and Post-Provisioning of BlueX Linux Servers]]
